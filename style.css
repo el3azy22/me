@@ -207,3 +207,7 @@ nav a{position:relative;flex:1 1 0;display:grid;place-items:center;padding-botto
 .asof[hidden]+.go{margin-top:26px}
 @media(min-width:400px) and (max-width:759px){.stg{--hx:calc((clamp(76px,22vw,128px) - 84px + clamp(9px,3.4vw,20px) - 13px)*1.2 + 4px)}}
 @media(min-width:760px) and (max-height:690px){.stg{--k:402px;--cw:clamp(90px,calc((100svh - var(--k))/1.45),330px)}.stg h1{height:84px}.stg h1 em{font-size:60px!important}.stg .sub{margin-top:8px}}
+
+/* أزرار الأغنية: التنزيل بقرص ذهبي، وصفحتها على المنصة بسهم. فوق بعض في التلفون وجنب بعض في الواسع */
+.tbs{flex:none;display:flex;flex-direction:column;margin-inline-end:4px}.tk .tbs a{height:44px;margin:0}.tk .dl svg{width:34px;height:34px;padding:8px;border-radius:50%;background:var(--gold);color:var(--navy);box-shadow:0 4px 12px -4px #000a}.tk .dl:active svg{transform:scale(.94)}
+@media(min-width:480px){.tbs{flex-direction:row}.tk .tbs a{width:48px;height:52px}}
