@@ -13,7 +13,7 @@ h1,h2,h3{font-weight:700;line-height:1.15}:focus-visible{outline:3px solid #fff;
 .wrap{max-width:1080px;margin:auto;padding-inline:20px}
 svg.i{width:20px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;flex:none}[dir=ltr] svg.i.fl{transform:scaleX(-1)}
 /* الصندوق أوسع من الحبر بوايد، عشان ما ينقص ذيل ج ولا نقاط ي في أي متصفح، والتدرج على مقاسه الأصلي */
-.au{display:inline-block;padding:.32em .14em .64em;margin:-.32em -.14em -.64em;background:linear-gradient(178deg,#FFFBEA 12%,#FFE6A6 40%,#D49C3A 55%,#FFE9B0 72%,#E7B95F 90%) 0 -.12em/100% calc(100% + .46em) no-repeat content-box,#E7B95F;-webkit-background-clip:text;background-clip:text;background-origin:content-box;color:transparent;-webkit-text-fill-color:transparent}
+.au{display:inline-block;padding:.32em .14em .64em;margin:-.32em -.14em -.64em;background:linear-gradient(178deg,#FFFBEA 12%,#FFE6A6 40%,#D49C3A 55%,#FFE9B0 72%,#E7B95F 90%) -.14em -.12em/calc(100% + .28em) calc(100% + .46em) no-repeat content-box,#E7B95F;-webkit-background-clip:text;background-clip:text;background-origin:content-box;color:transparent;-webkit-text-fill-color:transparent}
 /* البطاقة */
 .card{position:relative;display:block;width:100%;aspect-ratio:5/7;padding:5px;border-radius:22px;background:var(--foil);background-size:220% 220%;background-position:var(--sh,20%) 50%;box-shadow:0 22px 40px -18px #000a,0 2px 6px #0003;text-align:start}
 .card>i{position:absolute;inset:5px;border-radius:17px;overflow:hidden;background:var(--c);display:block;container-type:inline-size}
