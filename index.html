@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>العازي · أعمالي</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="كل تطبيقات وأعمال العازي في مكان واحد">
+<link rel="canonical" href="https://el3azy.com/me/"><link rel="icon" href="img/avatar.webp">
+<meta property="og:title" content="العازي · أعمالي"><meta property="og:description" content="كل تطبيقاتي وأعمالي في مكان واحد. افتح الظرف"><meta property="og:image" content="https://el3azy.com/me/share/home.jpg"><meta property="og:url" content="https://el3azy.com/me/"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="readex.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main>
+<section class="page" id="home">
+ <div id="hero"><img id="pic" alt="" aria-hidden="true"><canvas id="gl" role="img"></canvas>
+  <div class="top"><span></span><button class="lang"></button></div>
+  <div class="ttl"><h1 data-t="name">العازي</h1><p data-t="bio">الإمارات أولاً .. والباقي تفاصيل</p><button class="go lg" data-p="cards" data-k="all" data-t="enter">شوف أعمالي</button></div>
+  <ul id="works"></ul>
+  <div class="ctl"><button class="ar" id="hp"><svg class="i fl" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button class="ar" id="hn"><svg class="i fl" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button></div>
+  <button class="go sm" data-p="cards" data-k="all" data-t="enter">شوف أعمالي</button>
+  <div id="card" inert><button id="x"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><small id="ct"></small><h2 id="cn1"></h2><p id="cl"></p><div class="cb"><button class="ar" id="cp"><svg class="i fl" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button class="go" id="ca"></button><button class="ar" id="cn"><svg class="i fl" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button></div></div>
+ </div>
+ <div class="rooms"><p class="say" data-t="me">تطبيقات وألعاب وفعاليات وفيديوهات،<br>أغلبها عن الكرة الإماراتية.</p><div id="rooms"></div><img class="sign" src="img/logo.webp" alt="العازي @el3azy22" loading="lazy"></div>
+</section>
+<section class="page stg" id="cards" hidden><i class="beam"></i>
+ <div class="top"><span data-t="name">العازي</span><button class="lang"></button></div>
+ <div class="tabs" id="tabs"></div>
+ <h1><em id="word"></em></h1><p class="sub" id="sub"></p>
+ <div class="stage"><img class="azi" src="img/azi.webp" alt=""><div class="deck" id="deck" tabindex="0"></div></div>
+ <div class="act"><button class="ar" id="prev"><svg class="i fl" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button><button class="go" id="open">افتح البطاقة</button><button class="ar" id="next"><svg class="i fl" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button></div></section>
+<section class="page" id="me" hidden><div class="wrap"><div class="hd"><div class="beam"></div><h2 class="hn"><span data-t="full"><span class="au">إبراهيم</span> <span class="au">الحوسني</span></span><small data-t="aka">العازي</small></h2><div class="hp"><i></i><img id="mep" src="img/ibrahim.webp" width="397" height="780" alt="إبراهيم الحوسني" loading="lazy"></div></div><div class="bio" data-t="bio2"><p class="ld">إماراتي أعشق كرة القدم، ودورينا له مكانة خاصة&nbsp;عندي.</p><div><h3>شغفي</h3><p>أحول كل فكرة إلى واقع، وأنقل هذا الشغف لكل إماراتي وكل مشجع، عشان نقدم محتوى يليق بكرة&nbsp;الإمارات.</p></div><div><h3>هدفي</h3><p>أترك بصمة في خدمة المجتمع الإماراتي في شتى&nbsp;المجالات.</p></div><div><h3>طموحي</h3><p>أقدم دايماً شي&nbsp;مختلف.</p></div></div><div class="soc"></div><button class="qrb" id="qrb"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM19 14h1M14 19h1"/></svg><span data-t="qrb">بطاقتي بكود QR</span></button></div>
+ <div class="way"><h2><span class="au" data-t="way">محطاتي</span></h2><p id="wayp"></p><div id="trail"></div></div>
+ <div class="figs"><h2><span class="au" data-t="numt">أعمالي بالأرقام</span></h2><div id="numl"></div><p class="asof" data-t="asof">الأرقام لين 29 ديسمبر 2026</p><button class="go" data-p="talk" data-to=".deal" data-t="colab">تعاون معي</button></div></section>
+<section class="page" id="talk" hidden><div class="wrap"><h2 data-t="idea">عندك فكرة؟</h2><div class="chips" id="kind"></div><textarea id="msg"></textarea><a class="send" id="send" href="mailto:support@el3azy.com" data-t="send">أرسلها على الإيميل</a><p class="mail"><span data-t="or">أو راسلني على</span> <b dir="ltr">support@el3azy.com</b></p><div class="soc"></div></div>
+ <div class="deal"><div class="wrap"><h2><span class="au" data-t="deal">للتعاون والرعاية</span></h2><p data-t="dealp">اختار نوع التعاون، والرسالة تنكتب لك جاهزة.</p><div id="offers"></div><a class="send" id="dsend" href="mailto:support@el3azy.com" data-t="dsend">اكتب رسالة التعاون</a></div></div>
+ <footer><button id="again" data-t="again">افتح ظرف البطاقات من جديد</button><p data-t="foot">العازي · 2026</p></footer></section>
+</main>
+<i id="fade"></i><nav id="nav"></nav>
+<div id="work" tabindex="-1" role="dialog" aria-modal="true"></div>
+<div id="qr" role="dialog" aria-modal="true"></div>
+<div id="pack"><button class="skip" id="skip" data-t="skip">تخطي</button><div id="fl"></div><div class="pk" id="pk"><div class="x"><div class="pb"><div class="foil"></div><img src="img/logo.webp" alt="العازي"><b class="au" data-t="packn">أعمالي</b></div><div class="pt" id="pt"><div class="foil"></div></div></div><div class="cut" id="cut"><i></i></div></div><p class="hint" id="hint"><span data-t="tear">اسحب على الخط وافتح الظرف</span><small data-t="tear2">أو المسه</small></p></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="works.js"></script><script src="videos.js"></script><script src="app.js"></script><script src="hero.js" defer></script>
+</body></html>
