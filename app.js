@@ -45,8 +45,8 @@ const light=el=>{if(lit===el)return;if(lit){lit.classList.remove('lit');lit.quer
 const PAGES=['home','cards','me','talk'];let page='home';
 let gx=0,gy=0,gr=0,base=null,gyro=false;const tilt=(a,b)=>{if(page==='home'&&!$('work').className)return;gx=Math.max(-14,Math.min(14,a));gy=Math.max(-16,Math.min(16,b));gr=gr||requestAnimationFrame(()=>{gr=0;root.style.setProperty('--rx',gx.toFixed(2));root.style.setProperty('--ry',gy.toFixed(2))})};
 const onGyro=e=>{if(e.beta==null)return;if(!base){base=[e.beta,e.gamma];gyro=true}base[0]+=(e.beta-base[0])*.02;base[1]+=(e.gamma-base[1])*.02;tilt(-(e.beta-base[0])*.7,(e.gamma-base[1])*.7)};
-const askMotion=()=>{if(calm)return;const D=window.DeviceOrientationEvent;if(!D)return;const go=()=>addEventListener('deviceorientation',onGyro,{passive:true});try{D.requestPermission?D.requestPermission().then(r=>r==='granted'&&go()).catch(()=>{}):go()}catch(e){}};
-if(!(window.DeviceOrientationEvent&&DeviceOrientationEvent.requestPermission))askMotion();else{const f=()=>{if(page==='home'&&!$('work').className)return;removeEventListener('click',f);askMotion()};addEventListener('click',f)}
+/* الآيفون والآيباد يطلعون رسالة إذن حق الحركة، فما نطلبها أبداً: هناك الميلان بالإصبع بس */
+if(!calm&&window.DeviceOrientationEvent&&!('requestPermission'in DeviceOrientationEvent))addEventListener('deviceorientation',onGyro,{passive:true});
 addEventListener('pointermove',e=>{if(gyro||calm||!lit)return;const r=lit.getBoundingClientRect();tilt(-((e.clientY-r.top)/r.height-.5)*16,((e.clientX-r.left)/r.width-.5)*20)},{passive:true});
 addEventListener('pointerup',()=>gyro||calm||setTimeout(()=>tilt(0,0),500),{passive:true});
 
