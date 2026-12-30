@@ -85,7 +85,7 @@ h1 em.sw{animation:sw .55s cubic-bezier(.2,1.1,.4,1),glint 1.3s .25s ease-out bo
 .room b{font-size:min(28px,7.2vw);line-height:1.35;white-space:nowrap}.room small{font-size:min(15px,3.9vw);font-weight:600;line-height:1.55;white-space:nowrap}
 [dir=ltr] .room b{font-size:min(25px,6.2vw)}[dir=ltr] .room small{font-size:min(14px,3.6vw)}
 .room svg{position:absolute;bottom:18px;inset-inline-start:22px;width:22px}.room span{padding-bottom:26px}
-.r-dawri{--r:#0B1B45}.r-salfa{--r:#2A2624}.r-songs{--r:#062430}.r-events{--r:#0B3345}
+.r-dawri{--r:#0B1B45}.r-salfa{--r:#2A2624}.r-songs{--r:#04203C}.r-events{--r:#0B3345}
 .r-dawri img,.r-apps img{inset-block:0;margin-block:auto;inset-inline-end:3.5%;width:47%;height:80%;object-fit:contain;-webkit-mask-image:none;mask-image:none}.r-dawri img{width:42.5%;inset-inline-end:3%}[dir=ltr] .r-dawri img{width:40%;inset-inline-end:2.5%}.r-apps img{width:45%;filter:drop-shadow(0 12px 14px #04195a80)}.r-apps{--r:radial-gradient(90% 130% at 18% 45%,#2F74DE,#1246B4 75%)}[dir=ltr] .r-apps{--r:radial-gradient(90% 130% at 82% 45%,#2F74DE,#1246B4 75%)}
 .r-songs img{object-fit:contain;-webkit-mask-image:radial-gradient(closest-side,#000 88%,#0000);mask-image:radial-gradient(closest-side,#000 88%,#0000)}.r-salfa img{width:48%}
 .sign{display:block;height:210px;margin:44px auto 0}

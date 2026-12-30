@@ -64,7 +64,7 @@ const WORKS=[
 {id:'videos',n:'الفيديوهات',t:'فيديو',k:'watch',lib:1,bg:'#C93A20',fg:'#fff',ac:'#FFE3A0',dp:'#47100A',gl:'#E2482E',line:'الإمارات وأنيميشن وكرة الإمارات',
  about:'',story:'',nums:[],has:[],facts:[],shots:[],url:'https://el3azy.com/me/videos/',
  en:{n:'Videos',t:'Videos',line:'The UAE, animation and Emirati football'}},
-{id:'songs',n:'أغاني العازي',t:'أغاني',k:'song',lead:1,bg:'#7A1B3F',fg:'#fff',ac:'#FFC9A3',dp:'#3B061E',gl:'#C5336A',line:'8 أغاني',
+{id:'songs',iv:'?v=2',n:'أغاني العازي',t:'أغاني',k:'song',lead:1,bg:'#7A1B3F',fg:'#fff',ac:'#FFC9A3',dp:'#3B061E',gl:'#C5336A',line:'8 أغاني',
  about:'تقدر تسمع كل أغنية من هني، وتنزلها كاملة وتشاركها. والسهم جنب الاسم يفتح صفحتها على منصة العازي.',
  story:'كنت أبا أغنية بلهجتنا عن قوة دورينا وأنديته، بألوانها وألقابها. بدت بأغنية دوري أدنوك للمحترفين، وعقبها أغاني للأندية. وفي «شال ورا شال» مقطع لكل نادي من الـ14، بألوان شاله ولقبه.',
  nums:[['8','أغاني']],
