@@ -14,7 +14,7 @@ const WORKS=[
  en:{n:'VAR',t:'Game',line:'The Emirati football trivia game',about:'More than 1,000 questions on the league, the cups, the clubs and the national team. Play online with a code, or together on one phone.',
   story:'I was inspired by majlis games, but made it about the ADNOC Pro League. It began on one phone passed around the group, then went online with a code. My character is the VAR referee who rules on your answers.',nums:[['1,000+','questions']],
   has:['Online rooms with a code','Pass the phone','Friends cup','Charades round','Who scored it?','Missing player'],facts:[['Type','Trivia game'],['Released','27 Dec 2026'],['Price','Free']],cta:'Get it on the App Store'}},
-{id:'platform',iv:'?v=3',ba:['600/800','2026-11-13'],d:'2026-11-13',n:'منصة العازي',t:'منصة',k:'app',lead:1,bg:'#0B2C40',fg:'#fff',ac:'#F2C14E',dp:'#051A27',gl:'#1F7A9F',line:'تحديات دوري أدنوك للمحترفين',
+{id:'platform',iv:'?v=3',ba:['600/800','2026-11-13',1],d:'2026-11-13',n:'منصة العازي',t:'منصة',k:'app',lead:1,bg:'#0B2C40',fg:'#fff',ac:'#F2C14E',dp:'#051A27',gl:'#1F7A9F',line:'تحديات دوري أدنوك للمحترفين',
  about:'تحديات يومية وتوقعات وأدوات لجمهور دورينا. اختار ناديك، ونتيجتك تنحسب له.',
  story:'دورينا يستاهل، والمحتوى التفاعلي لجمهوره كان ناقص. فجمعت جمهور الـ14 نادي في مكان واحد: تلعب التحدي، ونقاطك تنحسب لك ولجمهور ناديك في دوري الجماهير.',
  nums:[['14','نادي'],['+10','تحديات وأدوات']],
